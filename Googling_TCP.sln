@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36811.4
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Googling_TCP", "Googling_TCP\Googling_TCP.csproj", "{3E1130C6-EE05-443B-9392-80C393AA5DF1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Googling_ui", "Googling_Serv\Googling_ui.csproj", "{70ED54EC-D574-43D5-9836-7D3BCCB72E99}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JIG_Clnt", "JIG_Clnt\JIG_Clnt.csproj", "{C9F5EA66-5EAE-4A60-AB18-1D37135287BE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TcpManager", "TcpManager\TcpManager.csproj", "{CA5C936B-D35E-4886-AF38-C5991C5C7FC4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3E1130C6-EE05-443B-9392-80C393AA5DF1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3E1130C6-EE05-443B-9392-80C393AA5DF1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3E1130C6-EE05-443B-9392-80C393AA5DF1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3E1130C6-EE05-443B-9392-80C393AA5DF1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{70ED54EC-D574-43D5-9836-7D3BCCB72E99}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{70ED54EC-D574-43D5-9836-7D3BCCB72E99}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{70ED54EC-D574-43D5-9836-7D3BCCB72E99}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{70ED54EC-D574-43D5-9836-7D3BCCB72E99}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C9F5EA66-5EAE-4A60-AB18-1D37135287BE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C9F5EA66-5EAE-4A60-AB18-1D37135287BE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C9F5EA66-5EAE-4A60-AB18-1D37135287BE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C9F5EA66-5EAE-4A60-AB18-1D37135287BE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CA5C936B-D35E-4886-AF38-C5991C5C7FC4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CA5C936B-D35E-4886-AF38-C5991C5C7FC4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CA5C936B-D35E-4886-AF38-C5991C5C7FC4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CA5C936B-D35E-4886-AF38-C5991C5C7FC4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6DE324A5-5A9A-4F4B-9B70-E58E66BF9B62}
+	EndGlobalSection
+EndGlobal
